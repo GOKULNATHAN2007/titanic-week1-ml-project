@@ -1,0 +1,6 @@
+Dataset file: data/train.csv
+Rows: 891
+Columns: 12
+Target: Survived (0 = did not survive, 1 = survived)
+Source page supplied by user: https://www.kaggle.com/datasets/yasserh/titanic-dataset
+The CSV is stored as train.csv for compatibility with this project. Original column names are retained.
